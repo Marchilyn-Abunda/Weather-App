@@ -1,0 +1,11 @@
+# Ignore system files
+desktop.ini
+Thumbs.db
+
+# Ignore IDE and build folders
+.vscode/
+.idea/
+.env
+node_modules/
+bin/
+obj/
